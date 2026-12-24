@@ -866,7 +866,7 @@ function MediaSection({
       </div>
 
       <p className="composer-media__limits">
-        单张图片不超过 20 MB；视频建议 MP4（H.264），单个不超过 80 MB、3 分钟。原型阶段的全部影像仅保存在本设备浏览器中。
+        单张图片不超过 20 MB；视频建议 MP4（H.264），单个不超过 80 MB、3 分钟。当前版本的全部影像仅保存在本设备浏览器中。
       </p>
 
       {items.length === 0 ? (

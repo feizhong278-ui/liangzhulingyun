@@ -173,7 +173,7 @@ export async function processVideoFile(file: File): Promise<MemoryMedia> {
     await waitForMediaEvent(video, 'loadedmetadata');
     const duration = Number.isFinite(video.duration) ? video.duration : undefined;
     if (duration !== undefined && duration > MEDIA_LIMITS.maxVideoSeconds) {
-      throw new MediaValidationError('原型阶段单个视频限制为 3 分钟，请剪辑后再试。');
+      throw new MediaValidationError('当前版本单个视频限制为 3 分钟，请剪辑后再试。');
     }
     const width = video.videoWidth || 0;
     const height = video.videoHeight || 0;

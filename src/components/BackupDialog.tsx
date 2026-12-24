@@ -167,7 +167,7 @@ export function BackupDialog({ open, onClose, ownerId, memoryCount, onImported, 
               <p className="backup__muted">浏览器未提供存储用量信息。</p>
             )}
             <p className="backup__local-note">
-              记忆保存在当前设备的浏览器中。清除浏览器数据、卸载浏览器或更换设备可能导致记录丢失；原型阶段不提供跨设备同步。
+              记忆保存在当前设备的浏览器中。清除浏览器数据、卸载浏览器或更换设备可能导致记录丢失；当前版本不提供跨设备同步。
             </p>
           </section>
 
