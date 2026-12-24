@@ -3,8 +3,8 @@
    ------------------------------------------------------------ */
 .letter-studio-dialog .dialog__panel {
   background:
-    radial-gradient(ellipse at 78% 4%, rgba(211, 180, 122, 0.1), transparent 36%),
-    radial-gradient(ellipse at 8% 82%, rgba(130, 145, 132, 0.06), transparent 34%),
+    radial-gradient(ellipse at 78% 4%, rgba(var(--gold-rgb), 0.1), transparent 36%),
+    radial-gradient(ellipse at 8% 82%, rgba(var(--jade-rgb), 0.06), transparent 34%),
     var(--night-900);
   color: var(--text-on-dark);
 }
@@ -26,7 +26,7 @@
   min-height: calc(68px + var(--safe-top));
   padding: var(--safe-top) clamp(18px, 4vw, 42px) 0;
   border-bottom: 1px solid var(--line-dark);
-  background: rgba(23, 19, 15, 0.93);
+  background: rgba(var(--night-950-rgb), 0.93);
   backdrop-filter: blur(18px) saturate(1.1);
   -webkit-backdrop-filter: blur(18px) saturate(1.1);
 }
@@ -89,7 +89,7 @@
   height: 6px;
   border-radius: var(--radius-round);
   background: var(--jade);
-  box-shadow: 0 0 0 3px rgba(130, 145, 132, 0.13);
+  box-shadow: 0 0 0 3px rgba(var(--jade-rgb), 0.13);
 }
 
 .studio-bar__progress {
@@ -150,14 +150,14 @@
   max-width: 380px;
   margin-top: 28px;
   padding: 22px 24px 24px;
-  border: 1px solid rgba(211, 180, 122, 0.2);
+  border: 1px solid rgba(var(--gold-rgb), 0.2);
   background-color: var(--paper-100);
   background-image:
-    linear-gradient(155deg, rgba(255, 250, 238, 0.5), transparent 42%),
+    linear-gradient(155deg, rgba(var(--paper-light-rgb), 0.5), transparent 42%),
     var(--texture-paper-image);
   background-size: auto, cover;
   color: var(--text-on-light);
-  box-shadow: 0 20px 50px rgba(6, 4, 2, 0.32);
+  box-shadow: 0 20px 50px rgba(var(--shadow-rgb), 0.32);
 }
 
 .studio-memory-card__mark {
@@ -169,7 +169,7 @@
   justify-content: center;
   width: 30px;
   height: 30px;
-  border: 1px solid rgba(140, 107, 53, 0.35);
+  border: 1px solid rgba(var(--gold-sediment-rgb), 0.35);
   border-radius: var(--radius-round);
   color: var(--gold-deep);
 }
@@ -266,11 +266,11 @@
 }
 
 .letter-choice:hover {
-  background: rgba(211, 180, 122, 0.045);
+  background: rgba(var(--gold-rgb), 0.045);
 }
 
 .letter-choice.is-selected {
-  background: linear-gradient(90deg, rgba(211, 180, 122, 0.09), transparent 86%);
+  background: linear-gradient(90deg, rgba(var(--gold-rgb), 0.09), transparent 86%);
 }
 
 .letter-choice:focus-within {
@@ -351,7 +351,7 @@
   margin-top: 24px;
   padding: 17px 18px;
   border: 1px solid var(--line-dark);
-  background: rgba(211, 180, 122, 0.045);
+  background: rgba(var(--gold-rgb), 0.045);
 }
 
 .letter-mode-note__label {
@@ -372,7 +372,7 @@
 }
 
 .letter-mode-note--remote {
-  border-color: rgba(211, 180, 122, 0.3);
+  border-color: rgba(var(--gold-rgb), 0.3);
 }
 
 .letter-transmission {
@@ -562,8 +562,8 @@
   gap: 5px;
   min-height: 44px;
   padding: 0 11px;
-  border: 1px solid rgba(43, 36, 27, 0.18);
-  background: rgba(241, 232, 213, 0.86);
+  border: 1px solid rgba(var(--ink-rgb), 0.18);
+  background: rgba(var(--paper-100-rgb), 0.86);
   color: var(--text-on-light);
   font-size: 10px;
   line-height: 1.4;
@@ -594,8 +594,8 @@
   gap: 6px;
   min-height: 32px;
   padding: 0 10px;
-  border: 1px solid rgba(43, 36, 27, 0.16);
-  background: rgba(241, 232, 213, 0.86);
+  border: 1px solid rgba(var(--ink-rgb), 0.16);
+  background: rgba(var(--paper-100-rgb), 0.86);
   color: var(--text-on-light-muted);
   font-size: 10px;
   line-height: 1.4;
@@ -673,14 +673,14 @@
 }
 
 .studio-notice--success {
-  border-color: rgba(130, 145, 132, 0.35);
-  background: rgba(130, 145, 132, 0.06);
+  border-color: rgba(var(--jade-rgb), 0.35);
+  background: rgba(var(--jade-rgb), 0.06);
   color: var(--jade-light);
 }
 
 .studio-notice--error {
   border-color: rgba(217, 140, 114, 0.4);
-  background: rgba(142, 64, 48, 0.06);
+  background: rgba(var(--danger-rgb), 0.06);
   color: var(--danger-on-dark);
 }
 
@@ -752,7 +752,7 @@
   margin-top: 9px;
   padding: 13px;
   border: 1px solid var(--line-dark);
-  background: rgba(255, 250, 238, 0.04);
+  background: rgba(var(--paper-light-rgb), 0.04);
   color: var(--text-on-dark);
   font-family: var(--font-display);
   font-size: 14px;

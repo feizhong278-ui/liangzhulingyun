@@ -16,7 +16,7 @@
     "kind": "photograph",
     "status": "provided",
     "pattern": "/assets/patterns/pattern-01.svg",
-    "accent": "#829184",
+    "accent": "#7C8A7B",
     "accentName": "良渚玉青",
     "note": "项目方提供实物图像"
   },
@@ -212,5 +212,5 @@
       "note": "待补充。正式发布前请以收藏单位公布信息、考古报告与学术出版物核校。"
     }
   ],
-  "cardAccent": "#829184"
+  "cardAccent": "#7C8A7B"
 }

@@ -11,7 +11,7 @@ function paragraphsToHtml(text: string): string {
 }
 
 function motifSvg(): string {
-  return `<svg viewBox="0 0 64 64" width="42" height="42" aria-hidden="true"><g fill="none" stroke="#8c6b35" stroke-width="1.2"><rect x="9" y="9" width="46" height="46"/><circle cx="32" cy="32" r="16"/><circle cx="32" cy="32" r="5"/><path d="M32 9v6M32 49v6M9 27h7M48 27h7"/></g></svg>`;
+  return `<svg viewBox="0 0 64 64" width="42" height="42" aria-hidden="true"><g fill="none" stroke="#705a3a" stroke-width="1.2"><rect x="9" y="9" width="46" height="46"/><circle cx="32" cy="32" r="16"/><circle cx="32" cy="32" r="5"/><path d="M32 9v6M32 49v6M9 27h7M48 27h7"/></g></svg>`;
 }
 
 export async function buildMemoryAlbumHtml(entry: MemoryEntry, artifactName: string): Promise<string> {
@@ -61,8 +61,8 @@ export async function buildMemoryAlbumHtml(entry: MemoryEntry, artifactName: str
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    background: #e6d8be;
-    color: #2b241b;
+    background: #e2d7c3;
+    color: #2b251d;
     font-family: "Songti SC", "Noto Serif SC", "STSong", "SimSun", serif;
     line-height: 1.95;
   }
@@ -72,31 +72,31 @@ export async function buildMemoryAlbumHtml(entry: MemoryEntry, artifactName: str
     padding: clamp(28px, 7vw, 74px);
     background:
       radial-gradient(circle at 30% 4%, rgba(255,250,238,.8), transparent 38%),
-      #f1e8d5;
-    box-shadow: 0 30px 80px rgba(43,36,27,.18);
+      #ece3d2;
+    box-shadow: 0 30px 80px rgba(43,37,29,.18);
   }
-  .top { display: flex; justify-content: space-between; gap: 20px; align-items: flex-start; border-bottom: 1px solid rgba(43,36,27,.24); padding-bottom: 22px; }
+  .top { display: flex; justify-content: space-between; gap: 20px; align-items: flex-start; border-bottom: 1px solid rgba(43,37,29,.24); padding-bottom: 22px; }
   .brand { display: flex; gap: 14px; align-items: center; }
   .brand strong { display: block; font-size: 24px; font-weight: 500; letter-spacing: .14em; }
-  .brand small { display: block; font-family: "Times New Roman", serif; font-size: 10px; letter-spacing: .2em; color: #7c6b50; }
-  .top .meta { text-align: right; font-size: 12px; color: #7c6b50; letter-spacing: .04em; }
-  .kicker { font-family: "Times New Roman", serif; font-size: 11px; letter-spacing: .2em; color: #8c6b35; margin: 38px 0 8px; }
+  .brand small { display: block; font-family: "Times New Roman", serif; font-size: 10px; letter-spacing: .2em; color: #6f6049; }
+  .top .meta { text-align: right; font-size: 12px; color: #6f6049; letter-spacing: .04em; }
+  .kicker { font-family: "Times New Roman", serif; font-size: 11px; letter-spacing: .2em; color: #705a3a; margin: 38px 0 8px; }
   h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 500; line-height: 1.4; letter-spacing: .06em; margin: 0; }
-  .meta-line { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; color: #6e6048; font-size: 13px; }
-  .body { margin-top: 38px; border-top: 1px solid rgba(43,36,27,.16); padding-top: 32px; }
-  .body p { margin: 0 0 1.1em; white-space: normal; font-size: 16px; color: #3f3426; line-height: 2; }
+  .meta-line { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; color: #6a5c46; font-size: 13px; }
+  .body { margin-top: 38px; border-top: 1px solid rgba(43,37,29,.16); padding-top: 32px; }
+  .body p { margin: 0 0 1.1em; white-space: normal; font-size: 16px; color: #3a332a; line-height: 2; }
   .images { margin-top: 36px; display: flex; flex-direction: column; gap: 28px; }
   figure { margin: 0; }
-  .image img { display: block; width: 100%; height: auto; border: 1px solid rgba(43,36,27,.12); }
-  figcaption { padding-top: 9px; font-size: 12px; color: #6e6048; }
-  .note { color: #8b7b64; }
+  .image img { display: block; width: 100%; height: auto; border: 1px solid rgba(43,37,29,.12); }
+  figcaption { padding-top: 9px; font-size: 12px; color: #6a5c46; }
+  .note { color: #6f6049; }
   .letter { margin-top: 54px; padding: 30px; border: 1px solid rgba(140,107,53,.32); background: rgba(255,250,238,.38); position: relative; }
-  .seal { position: absolute; top: 26px; right: 26px; width: 46px; height: 46px; border: 1px solid #8c6b35; display: flex; align-items: center; justify-content: center; color: #8c6b35; font-size: 22px; }
+  .seal { position: absolute; top: 26px; right: 26px; width: 46px; height: 46px; border: 1px solid #705a3a; display: flex; align-items: center; justify-content: center; background: #705a3a; color: #f4ede0; font-size: 22px; }
   .letter h2 { font-size: 22px; font-weight: 400; margin: 0; letter-spacing: .08em; }
-  .letter-body { margin-top: 22px; color: #3f3426; }
+  .letter-body { margin-top: 22px; color: #3a332a; }
   .letter-body p { margin: 0 0 1em; font-size: 15px; line-height: 1.95; }
-  .letter-note { margin: 22px 0 0; font-size: 11px; color: #8b7b64; }
-  .footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid rgba(43,36,27,.2); display: flex; justify-content: space-between; gap: 18px; color: #7c6b50; font-size: 11px; }
+  .letter-note { margin: 22px 0 0; font-size: 11px; color: #6f6049; }
+  .footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid rgba(43,37,29,.2); display: flex; justify-content: space-between; gap: 18px; color: #6f6049; font-size: 11px; }
   @media print {
     body { background: #fff; }
     .sheet { width: 100%; margin: 0; padding: 32px; box-shadow: none; }

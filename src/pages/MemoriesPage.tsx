@@ -216,7 +216,6 @@ export function MemoriesPage() {
 
       <header className="memory-hero">
         <div className="memory-hero__glow" aria-hidden="true" />
-        <img className="memory-hero__pattern" src={artifact.visual.pattern} alt="" aria-hidden="true" loading="lazy" />
         <div className="container memory-hero__inner">
           <div className="memory-hero__copy">
             <p className="eyebrow eyebrow--plain memory-hero__eyebrow">

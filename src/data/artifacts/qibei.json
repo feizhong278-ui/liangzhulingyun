@@ -16,7 +16,7 @@
     "status": "placeholder",
     "note": "造型示意图 · 待实物图像替换",
     "pattern": "/assets/patterns/pattern-02.svg",
-    "accent": "#8C6B35",
+    "accent": "#82653F",
     "accentName": "沉积暗金"
   },
   "ip": {
@@ -26,5 +26,5 @@
     "status": "pending",
     "pendingNote": "角色形象与讲解视频待接入。"
   },
-  "cardAccent": "#8C6B35"
+  "cardAccent": "#82653F"
 }

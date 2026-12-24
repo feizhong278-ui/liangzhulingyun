@@ -20,6 +20,8 @@ export function StoriesPage() {
   const tabsRef = useRef<HTMLDivElement>(null);
   const scrollPositions = useRef<Record<StoryTab, number | null>>({ ip: null, archive: null });
   const pending = artifact.ip.status !== 'ready' || !artifact.ip.video;
+  const detailImages = artifact.sections?.flatMap((section) => section.details ?? []) ?? [];
+  const heroDetail = detailImages.length > 0 ? detailImages[detailImages.length - 1] : null;
 
   useDocumentMeta(
     `${artifact.name} · 文物故事`,
@@ -91,7 +93,6 @@ export function StoriesPage() {
       />
 
       <section className="story-hero">
-        <img className="story-hero__pattern" src={artifact.visual.pattern} alt="" aria-hidden="true" />
         <div className="story-hero__glow" aria-hidden="true" />
         <div className="container story-hero__inner">
           <div className="story-hero__copy">
@@ -110,8 +111,8 @@ export function StoriesPage() {
             <p className="story-hero__tagline">{artifact.tagline}</p>
             {pending ? <p className="story-hero__status">档案整理中 · 造型示意</p> : null}
           </div>
-          <div className="story-hero__aside" aria-hidden="true">
-            <img src={artifact.visual.src} alt="" loading="lazy" decoding="async" />
+          <div className={`story-hero__aside${heroDetail ? ' story-hero__aside--detail' : ''}`} aria-hidden="true">
+            <img src={heroDetail?.src ?? artifact.visual.src} alt="" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -170,15 +171,8 @@ export function StoriesPage() {
         hidden={tab !== 'ip'}
       >
         <section className="ip-section">
-          <div className="ip-section__pattern" aria-hidden="true">
-            <img src={artifact.visual.pattern} alt="" loading="lazy" />
-          </div>
           <div className="container ip-layout">
             <div className="ip-stage">
-              <div className="ip-stage__meta">
-                <span className="label-latin">DIGITAL IP · {artifact.seriesLabel.replace('NO. ', '')}</span>
-                <span className={`ip-stage__dot${pending ? ' is-pending' : ''}`} />
-              </div>
               {!pending && artifact.ip.video ? (
                 <VideoPlayer video={artifact.ip.video} active={tab === 'ip'} speakerName={artifact.ip.name} artifactName={artifact.name} />
               ) : (
@@ -195,7 +189,6 @@ export function StoriesPage() {
             </div>
 
             <div className="ip-copy">
-              <p className="eyebrow eyebrow--plain ip-kicker">DIGITAL IP · 数字讲解人</p>
               <div className="ip-name">
                 <h2>{artifact.ip.name}</h2>
                 {artifact.ip.englishName ? <span>{artifact.ip.englishName}</span> : null}

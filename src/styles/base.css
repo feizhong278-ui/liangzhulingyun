@@ -20,7 +20,7 @@ body {
   color: var(--text-on-dark);
   font-family: var(--font-body);
   font-size: var(--fs-body);
-  font-weight: 350;
+  font-weight: var(--weight-body);
   line-height: var(--leading-body);
   letter-spacing: 0.012em;
   text-rendering: optimizeLegibility;
@@ -56,8 +56,9 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: var(--weight-title);
   letter-spacing: var(--tracking-cn);
+  line-height: 1.28;
   text-wrap: balance;
 }
 
@@ -111,7 +112,7 @@ textarea {
 }
 
 ::selection {
-  background: rgba(211, 180, 122, 0.32);
+  background: rgba(var(--gold-rgb), 0.32);
   color: var(--paper-50);
 }
 
@@ -120,7 +121,12 @@ textarea {
   outline-offset: 4px;
 }
 
-:where(.theme-paper) :focus-visible {
+:where(.theme-paper) :focus-visible,
+.memory-page > .page-bar :focus-visible,
+.memory-page :where(.memory-hero, .memory-body) :focus-visible,
+.memory-composer :focus-visible,
+.memory-detail-dialog :focus-visible,
+.story-panel--archive :focus-visible {
   outline-color: var(--gold-deep);
 }
 
@@ -136,7 +142,7 @@ textarea {
 ::-webkit-scrollbar-thumb {
   border: 2px solid transparent;
   border-radius: var(--radius-round);
-  background: rgba(211, 180, 122, 0.32);
+  background: rgba(var(--gold-rgb), 0.32);
   background-clip: padding-box;
 }
 
@@ -249,7 +255,7 @@ textarea {
   height: 6px;
   border-radius: var(--radius-round);
   background: var(--accent, var(--jade));
-  box-shadow: 0 0 0 3px rgba(130, 145, 132, 0.12);
+  box-shadow: 0 0 0 3px rgba(var(--jade-rgb), 0.12);
 }
 
 .hairline {
@@ -266,16 +272,17 @@ textarea {
 .texture-paper {
   background-color: var(--paper-100);
   background-image:
-    linear-gradient(180deg, rgba(255, 250, 238, 0.4), rgba(241, 232, 213, 0) 24%),
+    radial-gradient(ellipse 76% 42% at 30% 0%, rgba(var(--paper-light-rgb), 0.48), transparent 72%),
+    linear-gradient(180deg, rgba(var(--paper-light-rgb), 0.3), rgba(var(--paper-100-rgb), 0) 30%),
     var(--texture-paper-image);
-  background-size: auto, cover;
-  background-position: center, center;
-  background-blend-mode: normal, soft-light;
+  background-size: auto, auto, cover;
+  background-position: center top, center top, center;
+  background-blend-mode: normal, normal, soft-light;
 }
 
 .texture-earth {
   background-image:
-    radial-gradient(circle at 50% 30%, rgba(211, 180, 122, 0.12), transparent 45%),
+    radial-gradient(circle at 50% 28%, rgba(var(--gold-rgb), 0.08), transparent 44%),
     var(--texture-earth-image);
   background-size: auto, cover;
   background-position: center, center;
@@ -361,14 +368,14 @@ label {
 
 .btn--solid-light {
   border-color: var(--gold);
-  background: var(--gold);
-  color: var(--night-900);
+  background: var(--gold-deep);
+  color: var(--paper-100);
 }
 
 .btn--solid-light:hover {
   border-color: var(--gold-soft);
-  background: var(--gold-soft);
-  color: var(--night-900);
+  background: var(--gold-sediment);
+  color: var(--paper-50);
 }
 
 .btn--solid-dark {
@@ -384,7 +391,7 @@ label {
 }
 
 .btn--danger {
-  border-color: rgba(142, 64, 48, 0.4);
+  border-color: rgba(var(--danger-rgb), 0.4);
   color: var(--danger-on-dark);
 }
 
@@ -418,7 +425,7 @@ label {
   width: 44px;
   height: 44px;
   border: 1px solid transparent;
-  border-radius: var(--radius-round);
+  border-radius: 0;
   color: var(--text-on-dark);
   transition: color var(--dur) var(--ease), background-color var(--dur) var(--ease),
     border-color var(--dur) var(--ease), transform var(--dur-fast) var(--ease);
@@ -426,7 +433,7 @@ label {
 
 .icon-button:hover {
   border-color: var(--line-dark);
-  background: rgba(211, 180, 122, 0.06);
+  background: rgba(var(--gold-rgb), 0.06);
   color: var(--gold-soft);
 }
 
@@ -440,7 +447,7 @@ label {
 
 .theme-paper .icon-button:hover {
   border-color: var(--line-light);
-  background: rgba(43, 36, 27, 0.04);
+  background: rgba(var(--ink-rgb), 0.04);
   color: var(--text-on-light);
 }
 

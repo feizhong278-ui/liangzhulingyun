@@ -25,7 +25,7 @@
    Full-screen image viewer
    ------------------------------------------------------------ */
 .image-viewer-dialog {
-  background: rgba(12, 9, 6, 0.97);
+  background: rgba(var(--night-950-rgb), 0.97);
 }
 
 .image-viewer-dialog .dialog__panel {
@@ -48,7 +48,7 @@
   justify-content: space-between;
   gap: 24px;
   padding: calc(16px + var(--safe-top)) clamp(18px, 4vw, 48px) 16px;
-  background: linear-gradient(180deg, rgba(12, 9, 6, 0.78), transparent);
+  background: linear-gradient(180deg, rgba(var(--night-950-rgb), 0.78), transparent);
   pointer-events: auto;
 }
 
@@ -75,6 +75,7 @@
 }
 
 .lightbox__close {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -84,13 +85,35 @@
   margin-top: -3px;
   margin-right: -8px;
   border: 1px solid var(--line-dark);
-  border-radius: var(--radius-round);
+  border-radius: 0;
   color: var(--text-on-dark);
   transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
 }
 
+.lightbox__close::before {
+  position: absolute;
+  inset: 7px;
+  border: 1px solid var(--line-dark-faint);
+  border-radius: 50%;
+  content: "";
+  opacity: 0.55;
+  pointer-events: none;
+  transition: border-color var(--dur) var(--ease), opacity var(--dur) var(--ease), transform var(--dur) var(--ease);
+}
+
+.lightbox__close:hover::before {
+  border-color: var(--line-dark-strong);
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+.lightbox__close > * {
+  position: relative;
+  z-index: 1;
+}
+
 .lightbox__close:hover {
-  background: rgba(211, 180, 122, 0.08);
+  background: rgba(var(--gold-rgb), 0.08);
   color: var(--gold-soft);
 }
 
@@ -132,7 +155,7 @@
   justify-content: space-between;
   gap: 16px;
   padding: 14px clamp(18px, 4vw, 48px) calc(17px + var(--safe-bottom));
-  background: linear-gradient(0deg, rgba(12, 9, 6, 0.82), transparent);
+  background: linear-gradient(0deg, rgba(var(--night-950-rgb), 0.82), transparent);
   pointer-events: auto;
 }
 
@@ -166,7 +189,7 @@
 
 .lightbox__tools button:hover:not(:disabled) {
   border-color: var(--line-dark);
-  background: rgba(211, 180, 122, 0.07);
+  background: rgba(var(--gold-rgb), 0.07);
   color: var(--gold-soft);
 }
 

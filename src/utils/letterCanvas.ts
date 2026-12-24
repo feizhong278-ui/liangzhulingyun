@@ -29,10 +29,11 @@ const BODY_LINE_HEIGHT = 74;
 const BODY_FONT_SIZE = 36;
 const PARAGRAPH_GAP = 22;
 const FOOTER_RESERVE = 320;
-const TEXT = '#2b241b';
-const MUTED = '#6e6048';
-const FAINT = '#85755c';
-const ACCENT = '#8c6b35';
+const TEXT = '#2b251d';
+const MUTED = '#6a5c46';
+const FAINT = '#6f6049';
+const ACCENT = '#705a3a';
+const PAPER = '#f4ede0';
 
 type SpacedContext = CanvasRenderingContext2D & { letterSpacing?: string };
 
@@ -133,19 +134,19 @@ function drawPaperBackground(
   pattern: HTMLImageElement | null,
   grain: HTMLImageElement | null,
 ) {
-  ctx.fillStyle = '#f1e8d5';
+  ctx.fillStyle = PAPER;
   ctx.fillRect(0, 0, WIDTH, height);
 
   if (texture) {
     ctx.save();
     ctx.globalCompositeOperation = 'multiply';
-    ctx.globalAlpha = 0.32;
+    ctx.globalAlpha = 0.26;
     ctx.drawImage(texture, 0, 0, WIDTH, height);
     ctx.restore();
   }
 
   const light = ctx.createRadialGradient(WIDTH * 0.42, 180, 40, WIDTH * 0.42, 180, 760);
-  light.addColorStop(0, 'rgba(255, 250, 238, 0.64)');
+  light.addColorStop(0, 'rgba(250, 244, 231, 0.64)');
   light.addColorStop(1, 'rgba(255, 250, 238, 0)');
   ctx.fillStyle = light;
   ctx.fillRect(0, 0, WIDTH, height);
@@ -169,26 +170,28 @@ function drawPaperBackground(
   }
 
   ctx.save();
-  ctx.strokeStyle = 'rgba(140, 107, 53, 0.34)';
+  ctx.strokeStyle = 'rgba(130, 101, 63, 0.32)';
   ctx.lineWidth = 1.2;
   ctx.strokeRect(36, 36, WIDTH - 72, height - 72);
-  ctx.strokeStyle = 'rgba(140, 107, 53, 0.18)';
+  ctx.strokeStyle = 'rgba(130, 101, 63, 0.17)';
   ctx.strokeRect(46, 46, WIDTH - 92, height - 92);
   ctx.restore();
 }
 
 function drawSeal(ctx: CanvasRenderingContext2D, x: number, y: number, char: string) {
   ctx.save();
-  ctx.strokeStyle = ACCENT;
-  ctx.lineWidth = 1.6;
-  ctx.strokeRect(x, y, 80, 80);
-  ctx.beginPath();
-  ctx.arc(x + 40, y + 40, 28, 0, Math.PI * 2);
-  ctx.stroke();
   ctx.fillStyle = ACCENT;
+  ctx.fillRect(x, y, 80, 80);
+  ctx.strokeStyle = PAPER;
+  ctx.lineWidth = 1.2;
+  ctx.strokeRect(x + 8, y + 8, 64, 64);
+  ctx.beginPath();
+  ctx.arc(x + 40, y + 40, 24, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.fillStyle = PAPER;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.font = '400 31px "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", serif';
+  ctx.font = '400 28px "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", serif';
   ctx.fillText(char, x + 40, y + 42);
   ctx.restore();
 }
@@ -312,7 +315,7 @@ export async function renderLetterCanvas(
   });
 
   ctx.save();
-  ctx.strokeStyle = 'rgba(140, 107, 53, 0.45)';
+  ctx.strokeStyle = 'rgba(130, 101, 63, 0.42)';
   ctx.lineWidth = 1.2;
   ctx.beginPath();
   ctx.moveTo(PAD_X, 236);
@@ -364,7 +367,7 @@ export async function renderLetterCanvas(
   // Footer
   const footerLineY = height - 194;
   ctx.save();
-  ctx.strokeStyle = 'rgba(43, 36, 27, 0.22)';
+  ctx.strokeStyle = 'rgba(43, 37, 29, 0.2)';
   ctx.lineWidth = 1;
   ctx.beginPath();
   ctx.moveTo(PAD_X, footerLineY);

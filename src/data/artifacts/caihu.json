@@ -16,7 +16,7 @@
     "status": "placeholder",
     "note": "造型示意图 · 待实物图像替换",
     "pattern": "/assets/patterns/pattern-03.svg",
-    "accent": "#B08A52",
+    "accent": "#A3885E",
     "accentName": "稻穗浅金"
   },
   "ip": {
@@ -26,5 +26,5 @@
     "status": "pending",
     "pendingNote": "角色形象与讲解视频待接入。"
   },
-  "cardAccent": "#B08A52"
+  "cardAccent": "#A3885E"
 }

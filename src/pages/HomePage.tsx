@@ -57,10 +57,6 @@ export function HomePage() {
             loading="lazy"
             decoding="async"
           />
-          <div className="home__ordinal" aria-hidden="true">
-            {String(artifact.order).padStart(2, '0')}
-          </div>
-
           <div className="home__stage">
             <div className="home__plinth" aria-hidden="true" />
             <img
@@ -72,9 +68,6 @@ export function HomePage() {
               fetchPriority="high"
               draggable={false}
             />
-            <div className="home__status" aria-hidden="true">
-              {artifact.visual.status === 'placeholder' ? '造型示意' : artifact.archiveCode}
-            </div>
             <div className="home__object-label">
               <span className="home__age">
                 {pending ? (artifact.visual.note ?? '档案整理中') : ageLabel || artifact.tagline}
@@ -84,12 +77,6 @@ export function HomePage() {
               </h2>
               <span className="home__object-en">{artifact.englishName}</span>
             </div>
-          </div>
-
-          <div className="home__vertical" aria-hidden="true">
-            <span>{artifact.englishName}</span>
-            <span className="home__vertical-sep" />
-            <span>{artifact.seriesLabel}</span>
           </div>
         </section>
 
@@ -122,9 +109,7 @@ export function HomePage() {
         </nav>
       </div>
 
-      <footer className="home__footer">
-        <span>LIANGZHU · IMPRINTS OF TIME</span>
-        <span className="home__footer-sep" aria-hidden="true" />
+      <footer className="home__footer" aria-label="NFC 识别状态">
         <span>{cardId ? `NFC · 卡片已识别 · ···· ${cardId.slice(-4)}` : 'NFC · DIGITAL CULTURAL COLLECTION'}</span>
       </footer>
 
