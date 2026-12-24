@@ -1,0 +1,30 @@
+{
+  "slug": "taoding",
+  "order": 5,
+  "seriesLabel": "NO. 05 / 05",
+  "archiveCode": "LZ · TD 05",
+  "name": "鱼鳍形足陶鼎",
+  "englishName": "POTTERY DING WITH FIN-SHAPED LEGS",
+  "tagline": "良渚文化 · 陶器",
+  "summary": "良渚文化陶鼎的数字化档案正在整理中。待实物图像、讲解视频与专业档案接入后，这里将呈现它的完整故事。",
+  "contentStatus": "pending",
+  "contentNotice": "这件器物的实物图像、讲解视频与文化档案仍在整理中。当前页面展示的是依据器物名称制作的造型示意与 IP 设定，考古信息将在项目方提供后补充。",
+  "visual": {
+    "src": "/assets/artifacts/taoding/artifact.svg",
+    "alt": "鱼鳍形足陶鼎造型示意图",
+    "kind": "illustration",
+    "status": "placeholder",
+    "note": "造型示意图 · 待实物图像替换",
+    "pattern": "/assets/patterns/pattern-03.svg",
+    "accent": "#7D6A4E",
+    "accentName": "夯土褐"
+  },
+  "ip": {
+    "name": "鼎禾",
+    "gender": "女",
+    "role": "良渚灵韵 · 数字讲解人",
+    "status": "pending",
+    "pendingNote": "角色形象与讲解视频待接入。"
+  },
+  "cardAccent": "#7D6A4E"
+}

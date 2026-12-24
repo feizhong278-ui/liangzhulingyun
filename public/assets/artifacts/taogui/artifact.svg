@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <defs>
+    <linearGradient id="clay" x1="260" y1="160" x2="760" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8AB74"/><stop offset=".36" stop-color="#B28455"/><stop offset=".73" stop-color="#77502F"/><stop offset="1" stop-color="#3B2617"/>
+    </linearGradient>
+    <linearGradient id="clayLight" x1="330" y1="240" x2="460" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2D8B3" stop-opacity=".55"/><stop offset=".55" stop-color="#E3BC88" stop-opacity=".1"/><stop offset="1" stop-color="#E3BC88" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="clayDark" x1="620" y1="380" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4D3220" stop-opacity="0"/><stop offset="1" stop-color="#1F130B" stop-opacity=".62"/>
+    </linearGradient>
+    <radialGradient id="mouth" cx=".5" cy=".45" r=".6">
+      <stop stop-color="#2F1D10"/><stop offset="1" stop-color="#0D0805"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="2" seed="8" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="rim"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+
+  <ellipse cx="505" cy="886" rx="272" ry="34" fill="#080604" opacity=".48" filter="url(#blur)"/>
+
+  <!-- left bag leg -->
+  <path d="M320 570C252 666 244 778 300 862C354 884 406 824 422 736C439 643 418 598 397 568Z" fill="url(#clay)"/>
+  <path d="M320 570C252 666 244 778 300 862C320 802 332 690 352 600Z" fill="url(#clayLight)" opacity=".46"/>
+  <path d="M285 742C310 704 338 694 370 718" stroke="#E9C48F" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/>
+  <path d="M300 860C304 886 362 896 394 862" stroke="#3A2415" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+
+  <!-- right bag leg -->
+  <path d="M650 574C724 654 744 762 702 858C648 884 594 818 578 730C560 634 596 584 617 560Z" fill="url(#clay)"/>
+  <path d="M650 574C724 654 744 762 702 858C692 784 670 672 642 600Z" fill="url(#clayDark)" opacity=".85"/>
+  <path d="M702 842C700 876 650 889 612 860" stroke="#2E1B0E" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+  <path d="M658 720C682 698 714 706 730 748" stroke="#D6AA74" stroke-opacity=".26" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- central bag leg -->
+  <path d="M433 642C397 744 402 848 478 902C558 862 590 758 562 655C523 616 466 614 433 642Z" fill="url(#clay)"/>
+  <path d="M433 642C397 744 402 848 478 902C466 810 462 708 472 654Z" fill="url(#clayLight)" opacity=".48"/>
+  <path d="M478 902C526 872 554 824 566 764" stroke="#E0B47B" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/>
+  <path d="M478 902C506 916 540 900 558 874" stroke="#2E1B0D" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+
+  <!-- neck and belly -->
+  <path d="M405 168C405 260 374 314 323 383C260 470 248 560 302 624C360 694 648 704 717 626C779 557 750 457 679 382C628 328 599 266 596 168Z" fill="url(#clay)"/>
+  <path d="M405 168C405 260 374 314 323 383C260 470 248 560 302 624C340 668 404 690 456 700C386 639 358 516 390 405C416 316 444 258 470 188Z" fill="url(#clayLight)"/>
+  <path d="M596 168C598 272 628 334 678 390C739 461 765 550 727 616C674 684 545 700 454 700C574 669 654 595 653 498C651 389 605 293 596 168Z" fill="url(#clayDark)"/>
+
+  <!-- neck ridges and shoulder cord -->
+  <g stroke="#E2BC85" stroke-opacity=".35" stroke-width="3">
+    <path d="M406 236C462 258 538 260 595 236"/>
+    <path d="M398 276C458 300 548 301 604 278"/>
+    <path d="M387 318C454 342 557 344 620 318"/>
+    <path d="M348 398C420 431 590 434 664 394"/>
+    <path d="M306 558C402 596 613 600 718 554"/>
+  </g>
+  <g stroke="#2E1B0E" stroke-opacity=".32" stroke-width="3">
+    <path d="M404 252C466 277 542 278 598 253"/>
+    <path d="M356 414C435 450 575 453 657 410"/>
+    <path d="M300 576C408 618 616 619 725 570"/>
+  </g>
+
+  <!-- loop handle -->
+  <path d="M592 207C679 139 770 140 822 209C870 272 840 369 740 405" stroke="#5B3B23" stroke-width="34" stroke-linecap="round"/>
+  <path d="M592 207C679 139 770 140 822 209C858 256 846 323 791 365" stroke="url(#clay)" stroke-width="27" stroke-linecap="round"/>
+  <path d="M616 203C693 157 757 158 797 203" stroke="#F1D1A5" stroke-opacity=".52" stroke-width="5" stroke-linecap="round"/>
+  <path d="M783 337C752 365 706 377 674 369" stroke="#F1D1A5" stroke-opacity=".25" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- spout and mouth -->
+  <path d="M404 154C357 134 311 132 262 160C304 193 352 213 402 223Z" fill="url(#clay)"/>
+  <path d="M278 157C319 143 359 146 401 162" stroke="#F1D1A5" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M393 156C430 132 570 132 609 162C600 204 556 222 501 224C449 223 409 204 393 174Z" fill="url(#mouth)"/>
+  <path d="M401 155C447 129 563 130 607 161" stroke="#D9AE78" stroke-width="8" stroke-linecap="round"/>
+  <path d="M412 182C454 208 557 211 596 180" stroke="#6D4829" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+
+  <!-- mineral speckles -->
+  <g fill="#F0D4AC" opacity=".28">
+    <circle cx="452" cy="344" r="2.4"/><circle cx="512" cy="310" r="1.7"/><circle cx="566" cy="356" r="2.1"/>
+    <circle cx="392" cy="472" r="1.8"/><circle cx="472" cy="512" r="2.4"/><circle cx="612" cy="454" r="2"/>
+    <circle cx="334" cy="606" r="1.6"/><circle cx="692" cy="576" r="2.2"/><circle cx="446" cy="738" r="1.5"/>
+    <circle cx="510" cy="816" r="1.8"/><circle cx="318" cy="786" r="1.6"/><circle cx="662" cy="776" r="1.7"/>
+  </g>
+  <g fill="#23150C" opacity=".32">
+    <circle cx="542" cy="394" r="2.2"/><circle cx="424" cy="552" r="1.7"/><circle cx="574" cy="628" r="2.4"/>
+    <circle cx="368" cy="712" r="1.6"/><circle cx="538" cy="736" r="1.7"/><circle cx="666" cy="666" r="2.1"/>
+  </g>
+</svg>

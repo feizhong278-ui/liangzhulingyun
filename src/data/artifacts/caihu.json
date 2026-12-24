@@ -1,0 +1,30 @@
+{
+  "slug": "caihu",
+  "order": 4,
+  "seriesLabel": "NO. 04 / 05",
+  "archiveCode": "LZ · CH 04",
+  "name": "彩绘贯耳壶",
+  "englishName": "PAINTED JAR WITH HANDLES",
+  "tagline": "良渚文化 · 陶器",
+  "summary": "良渚文化彩陶器的数字化档案正在整理中。待实物图像、讲解视频与专业档案接入后，这里将呈现它的完整故事。",
+  "contentStatus": "pending",
+  "contentNotice": "这件器物的实物图像、讲解视频与文化档案仍在整理中。当前页面展示的是依据器物名称制作的造型示意与 IP 设定，考古信息将在项目方提供后补充。",
+  "visual": {
+    "src": "/assets/artifacts/caihu/artifact.svg",
+    "alt": "彩绘贯耳壶造型示意图",
+    "kind": "illustration",
+    "status": "placeholder",
+    "note": "造型示意图 · 待实物图像替换",
+    "pattern": "/assets/patterns/pattern-03.svg",
+    "accent": "#B08A52",
+    "accentName": "稻穗浅金"
+  },
+  "ip": {
+    "name": "彩壶",
+    "gender": "女",
+    "role": "良渚灵韵 · 数字讲解人",
+    "status": "pending",
+    "pendingNote": "角色形象与讲解视频待接入。"
+  },
+  "cardAccent": "#B08A52"
+}
