@@ -2,12 +2,17 @@
 
 **LIANGZHU · IMPRINTS OF TIME**
 
+[![Deploy to GitHub Pages](https://github.com/feizhong278-ui/liangzhulingyun/actions/workflows/deploy.yml/badge.svg)](https://github.com/feizhong278-ui/liangzhulingyun/actions/workflows/deploy.yml)
+
 > 一器藏千年，一念存时光。  
 > 穿越五千年的文明，珍藏属于你的记忆。
 
 良渚灵韵是一套以良渚文化为源头、以个人记忆为情感落点的数字文创网站原型。它是设计学硕士毕业设计《文化基因视角下良渚博物院文创设计研究》的数字体验部分，也是一套可以直接运行、替换内容并部署的作品级前端项目。
 
 网站用「NFC 实体文物记忆卡 → 专属数字文物空间 → 个人记忆时间轴 → 时光信笺」串联起文物文化传播与当代个人情感。当前第一版以 **玉琮 / 小玉** 为完整样板，其余四件文物使用同一套数据驱动的设计系统与功能组件。
+
+线上地址：**https://feizhong278-ui.github.io/liangzhulingyun/**  
+当前为 GitHub Pages 静态部署版本；AI 信笺使用演示模式，个人记忆保存在本机浏览器。
 
 ![良渚灵韵首页](docs/screenshots/01-home-mobile.jpg)
 
@@ -165,10 +170,10 @@ npm run preview
 
 ## 部署方法
 
-### GitHub Pages（当前站点 URL 的方式）
+### GitHub Pages（已上线）
 
-1. 把本项目推送到仓库（如 `liangzhulingyun`）。
-2. 仓库 **Settings → Pages → Build and deployment** 选择 **GitHub Actions**。
+1. 本项目位于仓库 `feizhong278-ui/liangzhulingyun`，线上地址见页首。
+2. 仓库 **Settings → Pages → Build and deployment** 已选择 **GitHub Actions**；在另一仓库首次部署时也需要同样设置。
 3. 默认分支推到 `main`（或 `master`）后，工作流 `Deploy 良渚灵韵 to GitHub Pages` 会自动构建。
 4. 工作流会将 `VITE_BASE` 设置为 `/<repository-name>/`，并自动生成 `404.html` 作为 SPA 深链回退。
 5. 访问 `https://<用户名>.github.io/<repository-name>/artifact/yucong`。
@@ -177,7 +182,11 @@ npm run preview
 >
 > GitHub Pages 是纯静态托管，**远程 AI 不可用**；请使用默认演示模式，或部署到带函数能力的平台（如 Vercel）。
 
-当前线上仍是旧的 Jekyll README 页面。本项目已配置 GitHub Actions，推送到 `main` 并把 Pages 源切换为 GitHub Actions 后，工作流会自动构建并替换为正式网站。
+本项目当前已通过 GitHub Actions 发布，线上地址为 `https://feizhong278-ui.github.io/liangzhulingyun/`。推送新的提交到 `main` 会自动重新构建并发布。
+
+替换前的旧 README 已保存为 [docs/legacy/README-original.md](docs/legacy/README-original.md)。
+
+> GitHub Pages 对 `/artifact/...` 这类直接深链会先以 404 状态返回同内容的 `404.html`，随后应用在浏览器端完成路由；页面本身是可访问的。根路径 `/liangzhulingyun/` 返回 200。若需要全部路由返回 200，可部署到支持重写的 Vercel/Netlify，或改用哈希路由。
 
 ### Vercel（推荐用于远程 AI）
 

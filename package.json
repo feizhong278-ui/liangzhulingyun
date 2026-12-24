@@ -4,6 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "description": "良渚灵韵 · 时光印记 — 良渚文化数字文创与个人记忆体验网站",
+  "homepage": "https://feizhong278-ui.github.io/liangzhulingyun/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/feizhong278-ui/liangzhulingyun.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build && node scripts/copy-404.mjs",
