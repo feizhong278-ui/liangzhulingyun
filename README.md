@@ -48,7 +48,7 @@
 | 页面 | 截图 |
 | --- | --- |
 | 首页（手机） | [01-home-mobile.jpg](docs/screenshots/01-home-mobile.jpg) |
-| 故事页 · 数字 IP（桌面） | [02-story-ip-desktop.jpg](docs/screenshots/02-story-ip-desktop.jpg) |
+| 故事页 · 数字人视频（桌面） | [02-story-ip-desktop.jpg](docs/screenshots/02-story-ip-desktop.jpg) |
 | 档案页（桌面） | [03-archive-desktop.jpg](docs/screenshots/03-archive-desktop.jpg) |
 | 我的记忆（手机） | [04-memory-mobile.jpg](docs/screenshots/04-memory-mobile.jpg) |
 | 时光信笺（手机） | [05-letter-mobile.jpg](docs/screenshots/05-letter-mobile.jpg) |
@@ -167,9 +167,9 @@ npm run preview
 
 ### 视频与字幕
 
-- 视频路径：`ip.video.src`；封面：`ip.video.poster`；字幕：`ip.video.subtitles`。
-- 视频比例可为 9:16、3:4、1:1、16:9；`aspectRatio` 只是预占位，实际播放时会读取 `videoWidth / videoHeight`。
-- 当前 `subtitle.vtt` 为演示字幕，已在数据与界面标注，请按正式口播替换。
+- 视频路径：`ip.video.src`；封面：`ip.video.poster`；字幕：`ip.video.subtitles`（可选，当前未配置）。
+- 视频比例可为 9:16、3:4、1:1、16:9；`aspectRatio` 只是预占位，实际播放时会读取 `videoWidth / videoHeight`。当前小玉正式视频为 3:4、约 45 秒。
+- 当前不再使用演示字幕；正式字幕待项目方提供。
 - 视频播放器完整规格与替换步骤见 [docs/ASSET-GUIDE.md](docs/ASSET-GUIDE.md)。
 
 ### 个人记忆

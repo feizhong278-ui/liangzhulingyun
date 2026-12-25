@@ -29,7 +29,7 @@ public/
         detail-02.webp         # 神人兽面纹局部
         digital-human.mp4      # 数字人讲解视频（H.264，704×1248）
         poster.webp            # 视频封面 704×1248
-        subtitle.vtt           # 中文字幕（当前为演示稿）
+        subtitle.vtt           # 中文字幕（当前未配置）
         character.webp         # IP 头像/角色备选素材（可选）
       taogui/artifact.svg      # 原创造型示意
       qibei/artifact.svg
@@ -92,18 +92,18 @@ public/
 当前玉琮视频：
 
 - 文件：`public/assets/artifacts/yucong/digital-human.mp4`
-- 规格：704×1248（约 9:16），约 21.8 秒，H.264 + AAC，约 3MB。
-- 封面：`poster.webp`；字幕：`subtitle.vtt`。
-- 原始文件大小约 21MB，已转码为 H.264 并启用 fast-start，同时保留原始素材在项目方。
+- 当前正式视频：1440×1920（3:4），约 45.4 秒，H.264 + AAC，约 75MB。
+- 封面：`poster.webp`（1080×1440）；当前未配置 `subtitle.vtt`。
+- 原始文件为 2160×2880 HEVC，约 166MB；上线版本已转码为 H.264 并启用 fast-start，原始素材保留在项目方。
 
 替换步骤：
 
 1. 建议输出浏览器通用的 **MP4（H.264 / yuv420p / AAC）**；9:16、3:4、1:1、16:9 均可，播放器会识别比例与 `contain` 完整显示。
 2. 用项目提供的封面替换 `poster.webp`（建议与原视频同比例，WebP 或 JPG）。
-3. 替换 `subtitle.vtt`（UTF-8，`.vtt` 文件，`WEBVTT` 头，时间格式 `00:00:00.000 --> 00:00:04.200`）。
-4. 在 `ip.video` 中更新 `src`、`poster`、`subtitles`、`aspectRatio`、`duration`、`captionNote`。
+3. 如项目方提供字幕，再替换 `subtitle.vtt`（UTF-8，`.vtt` 文件，`WEBVTT` 头，时间格式 `00:00:00.000 --> 00:00:04.200`）；当前未配置字幕。
+4. 在 `ip.video` 中更新 `src`、`poster`、`aspectRatio`、`duration`、`captionNote`；字幕为可选字段。
 5. 若其他文物尚未提供视频，保持 `ip.status: "pending"` 并且不配置 `ip.video`；IP 模块会自动降级为带说明的占位卡，不会出现空播放器或播放失败图标。
-6. 当前 `.vtt` 是界面演示用的示例字幕（与口播尚未最终校对），正式上线前必须替换并在 `captionNote` 中删除「示例」字样。
+6. 当前没有演示字幕；未来正式字幕请以项目方最终审定版本为准。
 
 视频播放器特性：
 
@@ -136,7 +136,7 @@ public/
 
 ## 5. 文本与字幕
 
-- 字幕文件：`public/assets/artifacts/yucong/subtitle.vtt`，UTF-8。
+- 字幕文件：当前未配置；未来可用 `public/assets/artifacts/yucong/subtitle.vtt`（UTF-8）。
 - 讲解文字（`ip.transcript`）在 `src/data/artifacts/yucong.json` 中，按空行拆分段落。
 - 文字稿必须与视频口播、正式档案保持一致；示例字幕与演示文字稿应在发布前替换/校对。
 - 档案文字不得更改事实：年代、尺寸、重量、出土地点、收藏单位、纹饰名称。
